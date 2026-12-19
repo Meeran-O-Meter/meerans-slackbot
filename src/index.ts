@@ -8,6 +8,15 @@ const app = new App({
 });
 
 (async () => {
+    //Welcoming za userrrr
+    app.event('member_joined_channel', async({event, say}) => {
+        if (event.channel === process.env.CHANNEL_ID){
+            await say(`<@U0A3CUSSP4J>, there's a strange creature at our doorstep..The names <@${event.user}> apparently. How nice..`);
+        };
+
+
+    });
+
     await app.start(process.env.PORT || 3300);
     app.logger.info("Meeranpheus is online!")
 })();
