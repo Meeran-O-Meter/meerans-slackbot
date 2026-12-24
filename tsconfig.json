@@ -1,0 +1,34 @@
+{
+    "compilerOptions": {
+
+        //File layout gogogogo
+        "rootDir": "./src",
+        "outDir": "./dist",
+
+        //Environment settings--is that you? *sob*
+        "module": "nodenext",
+        "target": "esnext",
+        "lib": ["esnext"],
+        "types": ["node"],
+
+        //Other outputs
+        "sourceMap": true,
+        "declaration": true,
+        "declarationMap": true,
+
+        //Sigh, TypeChecking Options
+        "noUncheckedIndexedAccess": true,
+        "exactOptionalPropertyTypes": true,
+
+        "strict": true,
+        "jsx": "react-jsx",
+        "verbatimModuleSyntax": true,
+        "noUncheckedSideEffectImports": true,
+        "moduleDetection": "force",
+        "skipLibCheck": true
+    },
+    "include": ["src"]
+
+}
+
+// I feel like I'm learning coding from scratch again, with all these new scary terms :cryin:
